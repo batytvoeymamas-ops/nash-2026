@@ -605,8 +605,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
           <div class="ph"><b>3,5 млн</b></div>
           <figcaption>символов, как целая «Война и мир»</figcaption></figure>
       </div>
-      <p class="fine">Слова считал по вхождению в сообщение, поэтому в «люблю» попали и фразы вроде «люблю гулять».</p>
-    </div>
+          </div>
   </section>
 
   <section class="pg pg-wine" id="s2" data-anim>
@@ -736,8 +735,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
         <span class="tagl">07 · Первые разы</span>
         <span class="script">Первые</span>
         <span class="caps">разы</span>
-        <p class="sub">Самые первые слова, найденные в вашей переписке. Каждое сообщение приходит по очереди, как в чате.</p>
-      </div>
+              </div>
       <div class="chat" id="chat">
         <div class="day">29 августа 2025</div>
         <div class="fmsg l">
@@ -895,7 +893,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 (function () {
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   function $(id) { return document.getElementById(id); }
-  function fmt(n) { return n.toLocaleString("ru-RU").replace(/\u00a0|\u202f/g, "\u00a0"); }
+  function fmt(n) { return n.toLocaleString("ru-RU").replace(/ | /g, " "); }
   function k(v) { return (v / 1000).toFixed(1).replace(".", ",") + "к"; }
 
   var NOW = function () { return /[?&]ny=1/.test(location.search) ? new Date(2027, 0, 1, 0, 5) : new Date(); };
