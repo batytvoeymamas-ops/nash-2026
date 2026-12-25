@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Наш 2026</title>
 <meta name="claude:search" content="Итоги года нашей любви: страница на телефон для двоих в винтажном бордово-кремовом стиле, собранная по переписке. Полароиды, киноплёнка по месяцам, гирлянда по часам, рецепт, starter pack, адвент-календарь истории, награды года, открытки со штемпелем и письмо в конверте. Страница открывается нажатием на бант. У каждого раздела своя анимация, на финале салют по нажатию.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -42,7 +47,11 @@ h1, h2, h3, h4, p, ul, ol, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 svg { display: block; }
 button { font: inherit; color: inherit; }
-.book { max-width: 480px; margin: 0 auto; box-shadow: 0 0 0 1px rgba(0,0,0,.08), 0 0 60px rgba(60,30,10,.35); background: var(--cream); position: relative; }
+.book { width: 100%; max-width: 480px; margin: 0 auto; box-shadow: 0 0 0 1px rgba(0,0,0,.08), 0 0 60px rgba(60,30,10,.35); background: var(--cream); position: relative; }
+@media (max-width: 520px) {
+  body { background: var(--cream); background-image: none; }
+  .book { max-width: none; box-shadow: none; }
+}
 .in { position: relative; z-index: 2; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
 
 .pg { position: relative; padding-block: 46px 62px; overflow: hidden; }
@@ -450,7 +459,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 .tray button.sel { border-color: var(--gold); transform: translateY(-6px) scale(1.1); box-shadow: 0 6px 12px rgba(0,0,0,.25); }
 .tray button.used { display: none; }
 </style>
-
+</head>
+<body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <path id="pmpath" d="M50,50 m-33,0 a33,33 0 1,1 66,0 a33,33 0 1,1 -66,0"/>
@@ -1351,3 +1361,5 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   })();
 })();
 </script>
+</body>
+</html>
